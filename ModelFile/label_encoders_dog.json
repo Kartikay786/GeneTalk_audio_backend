@@ -1,0 +1,10 @@
+{
+  "species_classes": [
+    "Dog"
+  ],
+  "intent_classes": [
+    "aggression",
+    "contact",
+    "play"
+  ]
+}
